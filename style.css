@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(205, 212, 212);
+}
+
+h1{
+    text-align: center;
+}
+.main-container{
+    max-width: 900px;
+    background-color: white;
+    margin: auto;
+    box-shadow: 2px 0 8px 2px gray;
+    padding: 5px;
+    border-radius: 2px;
+
+}
+
+.avail-prod-container{
+    display: flex;
+    flex-direction: column;
+    height: 60vh;
+    overflow:scroll;
+   
+}
+
+
+.cart-container{
+    display: flex;
+    flex-direction: column;
+}
+
+#feedback{
+    background-color: beige;
+    color: green;
+    position:fixed ;
+    top: 10px;
+    right: 10px;
+    font-size: 1rem;
+    display: none;
+
+}
+
+#totalPrice{
+   text-align: right;
+}
+.prod-class{
+    background-color: burlywood;
+    border: 2px solid black;
+    padding: 2px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px;
+    margin: 10px 0;
+
+}
+
+.addToCart-btn {
+    background-color: rgb(82, 82, 238); /* Vivid blue base color */
+    color: white; /* Text contrast */
+    padding: 10px 15px; /* More generous padding for a comfortable click area */
+    font-size: 1.2rem; /* Slightly larger font for better readability */
+    border-radius: 6px; /* Smooth rounded edges */
+    border: none; /* Removes any default border */
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); /* Subtle shadow for a 3D effect */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth hover and active animations */
+    cursor: pointer; /* Pointer cursor for interactivity */
+}
+
+.addToCart-btn:hover {
+    background-color: rgb(62, 62, 200); /* Slightly darker blue on hover */
+    transform: scale(1.05); /* Light scaling effect on hover */
+}
+
+.addToCart-btn:active {
+    background-color: rgb(50, 50, 180); /* Even darker shade for active state */
+    transform: scale(0.98); /* Slightly compress on click */
+}
+
+#actions{
+ 
+    padding: 10px;
+    display: flex;
+   justify-content: space-evenly;
+}
+
